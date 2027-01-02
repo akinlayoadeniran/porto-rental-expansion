@@ -29,6 +29,11 @@ I will produce a cleaned dataset, analysis notebooks, charts, a Power BI dashboa
 ## Current progress
 The repository structure, data dictionary, source plan, data download and first EDA are complete. Data cleaning, parish assignment, regulation checks, demand analysis and the dashboard are still missing.
 
+## Key findings so far
+- 11,190 of the 15,551 listings are in Porto, and 8,706 of those are entire homes with 0–2 bedrooms.
+- Among these, Aldoar, Foz do Douro e Nevogilde has the highest median asking price and Paranhos the lowest.
+- Asking prices do not show bookings, so no area is recommended yet.
+
 ## Known blockers or risks
 The main blocker is splitting the grouped central parishes, which needs parish boundaries that match the regulation. Rules and caps may change, and profit cannot be measured without cost data.
 
